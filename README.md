@@ -32,3 +32,4 @@ To analyze e-commerce sales and customer trends through interactive visualizatio
 ## Dashboard Preview
 See the dashboard screenshot uploaded in this repository.# Ecommerce-Sales-Customer-Analytics
 E-commerce Sales and Customer Analytics Dashboard using Power BI.
+![E-commerce Dashboard](image.png)
